@@ -1,0 +1,4 @@
+C:\Users\ACER\Downloads\Application development week -05\Task5a\obj\Debug\net9.0\Task5a.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Downloads\Application development week -05\Task5a\obj\Debug\net9.0\Task5a.AssemblyInfoInputs.cache
+C:\Users\ACER\Downloads\Application development week -05\Task5a\obj\Debug\net9.0\Task5a.AssemblyInfo.cs
+C:\Users\ACER\Downloads\Application development week -05\Task5a\obj\Debug\net9.0\Task5a.csproj.CoreCompileInputs.cache

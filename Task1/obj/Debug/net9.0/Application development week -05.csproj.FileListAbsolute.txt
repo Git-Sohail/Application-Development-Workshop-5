@@ -1,0 +1,14 @@
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\bin\Debug\net9.0\Application development week -05.exe
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\bin\Debug\net9.0\Application development week -05.deps.json
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\bin\Debug\net9.0\Application development week -05.runtimeconfig.json
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\bin\Debug\net9.0\Application development week -05.dll
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\bin\Debug\net9.0\Application development week -05.pdb
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.AssemblyInfoInputs.cache
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.AssemblyInfo.cs
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.dll
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\refint\Application development week -05.dll
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.pdb
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\Application development week -05.genruntimeconfig.cache
+C:\Users\ACER\Downloads\Application development week -05\Application development week -05\obj\Debug\net9.0\ref\Application development week -05.dll
